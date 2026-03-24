@@ -63,7 +63,7 @@ Sí. Si el switch que conecta tu base de datos con tu servidor web está dañado
 
 ---
 
-### 🎁 Bonus (extra)
+### 🎁 Bonus 
 
 **¿Y el balanceador de carga?**
 Es como un **repartidor inteligente**. Cuando muchos usuarios entran a tu app, él decide a qué servidor enviar cada uno para que ninguno se sobrecargue. Está después del router y antes de los switches.
@@ -78,10 +78,7 @@ Como desarrollador, en la nube configuras estos elementos con código (por ejemp
 
 ---
 
-### 🗣️ Para cerrar tu presentación (dicho simple)
 
 > "Entender redes no es solo para los de sistemas.  
-> Nos ayuda a nosotros, los desarrolladores, a saber por qué nuestra app se cae aunque el código esté bien.  
-> Nos permite encontrar el problema más rápido, hablar con los de infraestructura, y construir apps que realmente funcionan cuando hay muchos usuarios.  
-> **Un programador que sabe de redes es un programador que resuelve problemas de verdad."**
+
 
